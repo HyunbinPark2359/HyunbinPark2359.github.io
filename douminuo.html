@@ -52,8 +52,8 @@
 
       <h2 id="problems">Problems along the way</h2>
       <div class="prob">
-        <h3>No extra load on smartnuo's server</h3>
-        <p>smartnuo is a nonprofit site its operator pays for out of pocket. From the first release, the rule was that Douminuo adds no load to its server. Every request the extension makes was audited, repeats are cached, and static data ships inside the extension. Copying a team went from up to 8 requests to none, and the first calculator run from about 100 PokéAPI calls to none.</p>
+        <h3>Cutting requests nobody asked for</h3>
+        <p>smartnuo is a nonprofit website its operator pays for out of pocket, so Douminuo only sends the requests players ask for. Every request the extension makes was audited, repeats are cached, and static data ships inside the extension. Copying a team used to send 8 requests to smartnuo even when the copied text had no links. Now it sends none in that case. The first calculator run went from about 100 PokéAPI calls and 10 to 30 seconds to no calls at all, so it starts at once.</p>
       </div>
       <div class="prob">
         <h3>Surviving a full site rebuild</h3>
